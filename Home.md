@@ -33,3 +33,8 @@ gtag-opt-in requires two things:
 On one side Google Analytics must be working and on the other a banner library to show the opt-in option to the user.
 GTag Opt In will act as the middle man between these two.
 After rendering of cookie banner and user clicking opt-in, the library will enable Google Analytics.
+
+## Under the hood
+The `optin` method follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID.
+
+The `output` method follows the [Disable Google Analytics measurement] guide where Analytics is disabled programatically, even if it was enabled beforehand.
