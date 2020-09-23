@@ -37,4 +37,4 @@ After rendering of cookie banner and user clicking opt-in, the library will enab
 ## Under the hood
 The `optin` method follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID.
 
-The `output` method follows the [Disable Google Analytics measurement] guide where Analytics is disabled programatically, even if it was enabled beforehand.
+The `output` method follows the [Disable Google Analytics measurement](https://developers.google.com/analytics/devguides/collection/gtagjs/user-opt-out) guide where Analytics is disabled programatically, even if it was enabled beforehand.
