@@ -38,13 +38,10 @@ After rendering of cookie banner and user clicking opt-in, the library will enab
 
 ### `register(GAMeasurementID)`
 Params: `GAMeasurementID` - **required** - represents the value of the GA property ID.  
-Returns: a new `gtag` object.
+Returns: a new `GTagOptIn` object with the following two methods available.
 
-## The `gtag` object
-This object has two methods: `optin` and `optout`.
-
-### `optin`
+### `GTagOptIn.optin()`
 It follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID.
 
-### `optout`
+### `GTagOptIn.optout()`
 It follows the [Disable Google Analytics measurement](https://developers.google.com/analytics/devguides/collection/gtagjs/user-opt-out) guide where Analytics is disabled programatically, even if it was enabled beforehand.
