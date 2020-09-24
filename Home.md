@@ -41,7 +41,7 @@ Params: `GAMeasurementID` - **required** - represents the value of the GA proper
 Returns: a new `GTagOptIn` object with the following two methods available.
 
 ### `GTagOptIn.optin()`
-It follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID.
+It follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID. Plus it also follows the [IP anonymization with gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs/ip-anonymization) guide for a better GDPR compliance.
 
 ### `GTagOptIn.optout()`
 It follows the [Disable Google Analytics measurement](https://developers.google.com/analytics/devguides/collection/gtagjs/user-opt-out) guide where Analytics is disabled programatically, even if it was enabled beforehand.
