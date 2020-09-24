@@ -38,10 +38,18 @@ After rendering of cookie banner and user clicking opt-in, the library will enab
 
 ### `register(GAMeasurementID)`
 Params: `GAMeasurementID` - **required** - represents the value of the GA property ID.  
-Returns: a new `GTagOptIn` object with the following two methods available.
 
-### `GTagOptIn.optin()`
-It follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID. Plus it also follows the [IP anonymization with gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs/ip-anonymization) guide for a better GDPR compliance.
+Registers the GA property ID. Later calls from `optIn` and `optOut` methods will refer to this value.
 
-### `GTagOptIn.optout()`
-It follows the [Disable Google Analytics measurement](https://developers.google.com/analytics/devguides/collection/gtagjs/user-opt-out) guide where Analytics is disabled programatically, even if it was enabled beforehand.
+### `optIn()`
+Enables Google Analytics.
+
+Follows the [gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs) documentation to establish the specified GA Measurement ID as the default Google Analytics property ID. Plus it also follows the [IP anonymization with gtag.js](https://developers.google.com/analytics/devguides/collection/gtagjs/ip-anonymization) guide for a better GDPR compliance.
+
+### `optOut()`
+Disables Google Analytics.
+
+Follows the [Disable Google Analytics measurement](https://developers.google.com/analytics/devguides/collection/gtagjs/user-opt-out) guide where Analytics is disabled programatically, even if it was previously enabled.
+
+## Installation
+Checkout the [NPM](https://www.npmjs.com/package/gtag-opt-in) page for installation instructions.
