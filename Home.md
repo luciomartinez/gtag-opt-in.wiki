@@ -1,6 +1,10 @@
 # GTag Opt In
 > Google Analytics Opt In
 
+> [!WARNING]
+> I'm deprecating this package as it requires more time, than what I can give, to keep it up-to-date so that the dependencies remain secure. 
+> My recommendation would be to read the source code and implement it in your website instead, as it should be easy enough yet secure.
+
 ## Goal
 The library's goal is to facilitate using an opt-in approach of cookies with Google Analytics. 
 
